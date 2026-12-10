@@ -1,0 +1,63 @@
+.vc-mr-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-bottom: 12px;
+}
+
+.vc-mr-empty {
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.vc-mr-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: var(--background-secondary);
+}
+
+.vc-mr-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.vc-mr-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.vc-mr-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    color: var(--text-normal);
+}
+
+.vc-mr-top span {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.vc-mr-text {
+    color: var(--text-muted);
+    font-size: 13px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.vc-mr-btn {
+    padding: 4px 10px;
+    border-radius: 4px;
+    background: var(--background-modifier-accent);
+    color: var(--text-normal);
+}
+
+.vc-mr-danger:hover {
+    background: var(--red-400, #da373c);
+    color: #fff;
+}
